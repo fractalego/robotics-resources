@@ -24,6 +24,7 @@
 |---|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|
 | awesome-robotframework | A curated list of resources and libraries for the Robot Framework, providing useful information and examples for hobbyists interested in automation aspects of robotics.                                                                                                                                       | https://github.com/MarketSquare/awesome-robotframework| 
 | awesome-robotics | A curated list of resources and libraries for robotics, covering various aspects of robotics development, including hardware, software, and research.                                                                                                                                                          | https://github.com/ahundt/awesome-robotics |
+| BotsTest | A robotics and embodied AI reference collection with source-linked robot profiles, learning routes, and indexes for models, datasets, and benchmarks. | [Website](https://botstest.com/) |
 
 
 
